@@ -2,7 +2,7 @@
 
 Since one of the main tenet of CDL is `(6) use digital rights management to prevent copying and redistribution.` we need to try prevent users from downloading/copying the item.
 
-As of early 2021, if you upload a pdf of scanned page images **with OCR data** and share it to a user, even with “Prevent commenters and viewers from downloading, printing, or copying files” option tuned on. The user WILL be able to hit ctrl+s on a browser and save the viewer as .html file, which WILL include the OCR text.
+As of early 2021, if you upload a pdf of scanned page images **with OCR data** and share it to a user, even with “Prevent commenters and viewers from downloading, printing, or copying files” option turned on. The user WILL be able to hit ctrl+s on a browser and save the viewer as .html file, which WILL include the OCR text.
 
 The obvious solution is to just don't OCR it, but what about 'accessible user' e.g. visually impaired? Since the pdf is basically images of pages from a book, s/he won't be able to use a screen reader to read it and etc.
 
@@ -22,8 +22,12 @@ You can manage Accessible users at {{app}}/admin/accessible
 2. staff upload the PDF WITH-OCR data using the CDL app, the app will automatically create another version with OCR data stripped out
 
 ## What's actually happening when I upload the PDF
+1. it'll save the pdf to a ./private_temp directory
+2. it'll use [cpdf](https://github.com/coherentgraphics/cpdf-binaries) command the create another copy of the pdf with OCR data removed `cpdf -remove-all-text in.pdf -o out.pdf`.*
+3. it'll upload both files to Google Drive
+4. it'll delete the temp files
 
-1. It will remove the OCR data by using [cpdf](https://github.com/coherentgraphics/cpdf-binaries) `cpdf -remove-all-text in.pdf -o out.pdf`.
+*This `-remove-all-text` flag will simply remove ALL/ANY text from a PDF file (IF YOU KNOW A BETTER WAY TO REMOVE OCR DATA, please [create an issue](https://github.com/Fordham-University-Libraries/G-CDL/issues/new/choose)) therefore, if you upload a pdf with text e.g. [this](https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf) all the text will be removed. 
 
-This `-remove-all-text` flag will simply remove ALL/ANY text from a PDF file (IF YOU KNOW A BETTER WAY TO REMOVE OCR DATA, please [create an issue](https://github.com/Fordham-University-Libraries/G-CDL/issues/new/choose)) therefore, if you upload a pdf with text e.g. [this](https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf) all the text will be removed. Again, the app is designed for you to upload a pdfs of a scanned book page images.
+Again, the app is designed for you to upload a pdfs of a scanned book page images.
 
