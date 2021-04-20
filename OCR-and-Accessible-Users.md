@@ -25,5 +25,5 @@ You can manage Accessible users at {{app}}/admin/accessible
 
 1. It will remove the OCR data by using [cpdf](https://github.com/coherentgraphics/cpdf-binaries) `cpdf -remove-all-text in.pdf -o out.pdf`.
 
-This `-remove-all-text` flag will simply remove ALL/ANY text from a PDF file (IF YOU KNOW A BETTER WAY TO REMOVE OCR DATA, please create an issue) therefore, if you upload a pdf with text e.g. [this](https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf) all the text will be removed. Again, the app is designed for you to upload a pdfs of a scanned book page images.
+This `-remove-all-text` flag will simply remove ALL/ANY text from a PDF file (IF YOU KNOW A BETTER WAY TO REMOVE OCR DATA, please [create an issue](https://github.com/Fordham-University-Libraries/G-CDL/issues/new/choose)) therefore, if you upload a pdf with text e.g. [this](https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf) all the text will be removed. Again, the app is designed for you to upload a pdfs of a scanned book page images.
 
