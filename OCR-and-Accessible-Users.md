@@ -18,7 +18,8 @@ You can manage Accessible users at {{app}}/admin/accessible
 
 ## What's the scanning/uploading procedure for staff?
 
-1. staff scan a book, run OCR on it, save it as a PDF
+1. staff scan a book, run OCR on it (e.g. with output option = "searchable image" in Acrobat), save it as a PDF
+![Example of Acrobat OCR options dialog](https://web.archive.org/web/20210217220731/https://www.adobe.com/content/dam/cc1/us/en/accessibility/products/acrobat/pdf-repair-perform-ocr/1428328077528.png.img.png)
 2. staff upload the PDF WITH-OCR data using the CDL app, the app will automatically create another version with OCR data stripped out
 
 ## What's actually happening when I upload the PDF
