@@ -28,7 +28,7 @@ You can manage Accessible users at {{app}}/admin/accessible
 3. it'll upload both files to Google Drive
 4. it'll delete the temp files
 
-*This `-remove-all-text` flag will simply remove ALL/ANY text from a PDF file (IF YOU KNOW A BETTER WAY TO REMOVE OCR DATA, please [create an issue](https://github.com/Fordham-University-Libraries/G-CDL/issues/new/choose)) therefore, if you upload a pdf with text e.g. [this](https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf) all the text will be removed. 
+*This `-remove-all-text` flag will simply remove ALL/ANY text from a PDF file (IF YOU KNOW A BETTER WAY TO REMOVE OCR DATA, please [create an issue](https://github.com/Fordham-University-Libraries/G-CDL/issues/new/choose)) therefore, if you upload a pdf with text e.g. [this](https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf) all the text will be removed. -- **YOU CAN override it by toggling the 'Create a No-OCR version?' option on the upload screen**
 
 Again, the app is designed for you to upload a pdfs of a scanned book page images.
 
